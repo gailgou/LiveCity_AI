@@ -1,0 +1,24 @@
+[
+  {
+    "city_name": "昆明",
+    "annual_temp": 15.5,
+    "max_temp": 30.0,
+    "min_temp": 0.5,
+    "pm25": 26,
+    "house_price": 12000,
+    "hospital_count": 15,
+    "has_high_speed_rail": true,
+    "has_airport": true
+  },
+  {
+    "city_name": "贵阳",
+    "annual_temp": 15.0,
+    "max_temp": 32.0,
+    "min_temp": 2.0,
+    "pm25": 30,
+    "house_price": 9000,
+    "hospital_count": 12,
+    "has_high_speed_rail": true,
+    "has_airport": true
+  }
+]
